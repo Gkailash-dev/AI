@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kailash</string>
+    <string name="channel_wake_name">Hands-free listening</string>
+    <string name="channel_wake_desc">Ongoing notification while the wake phrase “Light up” is being listened for.</string>
+    <string name="channel_float_name">Floating shortcut</string>
+    <string name="channel_float_desc">Ongoing notification while the floating microphone shortcut is shown.</string>
+    <string name="channel_launch_name">Assistant actions</string>
+    <string name="channel_launch_desc">Tap-to-open prompts when the assistant needs to open another app from the background.</string>
+    <string name="channel_reminder_name">Reminders</string>
+    <string name="talk_label">Tap to talk</string>
+</resources>
