@@ -1,0 +1,10 @@
+# Copy this file to local.properties (which is git-ignored) and fill it in.
+# sdk.dir is written by Android Studio automatically; set it yourself for CLI builds.
+sdk.dir=/path/to/Android/Sdk
+
+# Development-only Gemini key (https://aistudio.google.com/app/apikey).
+# WARNING: this value is compiled into the APK and can be extracted by anyone
+# who has the APK. Use it only for development; see README for the backend-proxy option.
+GEMINI_API_KEY=
+# Optional: override the model (default gemini-2.5-flash)
+GEMINI_MODEL=gemini-2.5-flash
